@@ -221,15 +221,15 @@ If you find this repository useful, please consider citing:
 [The price of decentralization in managing engineering systems through multi-agent reinforcement learning](https://doi.org/10.1016/j.ress.2026.113536)
 
 ```bibtex
-@article{bhustali_priceofdecentralization_2026,
-title = {The price of decentralization in managing engineering systems through multi-agent reinforcement learning},
-journal = {Reliability Engineering & System Safety},
-pages = {113536},
-year = {2026},
-issn = {0951-8320},
-doi = {10.1016/j.ress.2026.113536},
-url = {https://www.sciencedirect.com/science/article/pii/S0951832026013396},
-author = {Prateek Bhustali and Pablo G. Morato and Konstantinos G. Papakonstantinou and Charalampos P. Andriotis},
+@article{bhustali2027price,
+  title   = {The price of decentralization in managing engineering systems through multi-agent reinforcement learning},
+  author  = {Bhustali, Prateek and Morato, Pablo G. and Papakonstantinou, Konstantinos G. and Andriotis, Charalampos P.},
+  journal = {Reliability Engineering \& System Safety},
+  volume  = {279},
+  pages   = {113536},
+  year    = {2027},
+  issn    = {0951-8320},
+  doi     = {10.1016/j.ress.2026.113536}
 }
 ```
 
